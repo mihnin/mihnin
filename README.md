@@ -2,6 +2,8 @@
 
 ![Aleksei Mikhnin, AI Solutions Architect. Industrial AI, SAP, 1C, Excel and forecasting.](https://raw.githubusercontent.com/mihnin/mihnin/master/portfolio.svg?v=industrial-ai)
 
+🎬 [**Meet me in 30 seconds**](https://www.linkedin.com/feed/update/urn:li:activity:7540502867493711872/) · LinkedIn · English 0:00 / Русский 0:15
+
 [**BaseModel · 89-second demo**](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-Brief-EN.mp4)　·　[**Check 12 forecasts**](https://github.com/mihnin/mihnin/blob/master/working-capital.md)　·　[**How I design AI agents**](https://www.linkedin.com/feed/update/urn:li:activity:7540469645993132032/)
 
 I’m an **AI Solutions Architect** for industrial finance and operations teams. I’ve supported 35 reporting units in SAP and built an on-premises platform that connects SAP, 1C and Excel.

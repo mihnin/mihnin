@@ -2,6 +2,8 @@
 
 ![Алексей Михнин, архитектор ИИ-систем. Промышленный ИИ, SAP, 1С, Excel и прогнозирование.](https://raw.githubusercontent.com/mihnin/mihnin/master/portfolio-ru.svg?v=industrial-ai)
 
+🎬 [**Знакомство за 30 секунд**](https://www.linkedin.com/feed/update/urn:li:activity:7540502867493711872/) · LinkedIn · English 0:00 / Русский 0:15
+
 [**BaseModel · видео 1:45**](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-Brief-RU.mp4)　·　[**Проверить 12 прогнозов**](https://github.com/mihnin/mihnin/blob/master/working-capital.ru.md)　·　[**Как я выбираю архитектуру ИИ · EN**](https://www.linkedin.com/feed/update/urn:li:activity:7540469645993132032/)
 
 Я **архитектор ИИ-систем**. Работаю с финансовыми и производственными подразделениями. Сопровождал 35 единиц отчётности в SAP и разработал платформу, которая связывает SAP, 1С и Excel внутри корпоративной сети.
