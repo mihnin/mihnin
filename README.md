@@ -2,11 +2,25 @@
 
 ![Aleksei Mikhnin, AI Solutions Architect. Industrial AI, SAP, 1C, Excel and forecasting.](https://raw.githubusercontent.com/mihnin/mihnin/master/portfolio.svg?v=industrial-ai)
 
-I’m an **AI Solutions Architect** working with industrial companies. I build forecasting tools and AI agents for production and finance teams. My work includes an on-premises platform that connects SAP, 1C and Excel. I also teach Python, big data analytics and machine learning at MISIS University.
+[**BaseModel · 89-second demo**](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-Brief-EN.mp4)　·　[**Check 12 forecasts**](https://github.com/mihnin/mihnin/blob/master/working-capital.md)　·　[**How I design AI agents**](https://www.linkedin.com/feed/update/urn:li:activity:7540469645993132032/)
+
+I’m an **AI Solutions Architect** for industrial finance and operations teams. I’ve supported 35 reporting units in SAP and built an on-premises platform that connects SAP, 1C and Excel.
+
+I live and work between **Moscow and Kuala Lumpur**. I’m currently in Moscow and open to fully remote work.
+
+## [BaseModel](https://github.com/mihnin/BaseModel)　·　Finance and operations
+
+**When should treasury question a better forecast?** I tested 60 one-month forecasts across five indicators on synthetic data. For net working capital, the ensemble lowered annual error (WAPE) from **8.17% to 6.56%** compared with repeating the previous month. It still lost to that simple baseline in five months.
+
+[![Explore the BaseModel demonstration. The plot compares actuals, the ensemble and the previous month on synthetic data.](https://raw.githubusercontent.com/mihnin/BaseModel/main/assets/cover-en.png)](https://github.com/mihnin/BaseModel)
+
+[**Check January and July side by side**](https://github.com/mihnin/mihnin/blob/master/working-capital.md) to see how the ensemble can help in one month and underestimate working capital in another. The full study covers inventory, EBITDA, freight and production volume. It explains how the ensemble weights statistical models and a transformer. I also outline how I’d extend the workflow to tax planning and financial reporting. The application code is private.
+
+[**View the case study**](https://github.com/mihnin/BaseModel)　·　[Demo · 2:17](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-EN.mp4)　·　[Architecture](https://github.com/mihnin/BaseModel#architecture)　·　[Interface gallery](https://github.com/mihnin/BaseModel/blob/main/GALLERY.md)
 
 ## How I decide where to use agents
 
-**If one fact changes, which decisions do we have to revisit?** Consider this illustrative example. A camera records a delivery at 23:55 on 31 December. A clerk enters the receipt in SAP at 00:07 on 1 January.
+**If one fact changes, which decisions do we have to revisit?** Imagine a delivery at a factory. A camera records a delivery at 23:55 on 31 December. A clerk enters the receipt in SAP at 00:07 on 1 January.
 
 - **At the dock**, agents can check the gate, unloading and pallet labels independently. An orchestrator matches event IDs and timestamps to the delivery and flags missing pallets for the shift supervisor.
 - **At year-end**, one reporting agent can check the contract, acceptance documents and SAP posting against the same version of the records. Code runs the reconciliations. An accountant reviews the evidence and approves any correction.
@@ -16,16 +30,6 @@ I’m an **AI Solutions Architect** working with industrial companies. I build f
 </p>
 
 [**Read the full example on LinkedIn**](https://www.linkedin.com/feed/update/urn:li:activity:7540469645993132032/)
-
-## [BaseModel](https://github.com/mihnin/BaseModel)　·　Finance and operations
-
-**How much cash will be tied up in working capital next month?** In a synthetic January example the ensemble reduced the gap from RUB 42.96 million to RUB 22.59 million compared with carrying December forward. Would that be good enough for a treasury decision?
-
-[![Explore the BaseModel demonstration. The plot compares actuals, the ensemble and the previous month on synthetic data.](https://raw.githubusercontent.com/mihnin/BaseModel/main/assets/cover-en.png)](https://github.com/mihnin/BaseModel)
-
-I tested **60 one-month forecasts** on synthetic data. A weighted ensemble combines methods ranging from simple baselines to a transformer. Annual WAPE was 6.56% for working capital, 3.66% for inventory and 20.30% for EBITDA. The case study also covers production volumes, freight and the path to tax planning and financial reporting. The source code is private.
-
-[**View the case study**](https://github.com/mihnin/BaseModel)　·　[Demo · 2:17](https://github.com/mihnin/BaseModel/releases/download/demo-v1/BaseModel-EN.mp4)　·　[Architecture](https://github.com/mihnin/BaseModel#architecture)　·　[Interface gallery](https://github.com/mihnin/BaseModel/blob/main/GALLERY.md)
 
 ## Three mobile apps I built
 
@@ -42,6 +46,8 @@ PlateIQ includes the Flutter and FastAPI source, PostgreSQL schema and instructi
 ## Enterprise AI under NDA
 
 I also build bots, agent systems and digital avatars. For on-premises deployments, I run open-weight models and keep calculations and access checks in dedicated tools. Many projects are covered by confidentiality agreements. I’ll publish selected examples here and on LinkedIn as I obtain permission.
+
+I teach Python, big data analytics and machine learning at MISIS University.
 
 [**Talk to me on LinkedIn**](https://www.linkedin.com/in/aleksei-mikhnin-49143825/) about the decision you want to automate, the systems it depends on and how you verify the result. No company data is needed to start.
 
