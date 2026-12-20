@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="376" viewBox="0 0 1240 376" role="img" aria-labelledby="heading description">
 <title id="heading">Алексей Михнин · Корпоративный ИИ и машинное обучение</title>
-<desc id="description">Три интерфейса — дневник PlateIQ, запись встречи NODA и календарь Stellara.</desc>
+<desc id="description">BaseModel, PlateIQ, NODA, Stellara</desc>
 <defs>
   <linearGradient id="background" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#0b1925"/><stop offset=".56" stop-color="#0c1320"/><stop offset="1" stop-color="#15182f"/></linearGradient>
   <linearGradient id="spectrum"><stop stop-color="#34e1b4"/><stop offset=".52" stop-color="#55c4fb"/><stop offset="1" stop-color="#ac98ff"/></linearGradient>
@@ -9,10 +9,10 @@
 </defs>
 <g clip-path="url(#frame)" font-family="Inter,Segoe UI,Arial,sans-serif">
 <rect width="1240" height="376" fill="url(#background)"/>
-<path d="M56 55 H188" fill="none" stroke="url(#spectrum)" stroke-width="5" stroke-linecap="round"/>
-<text x="54" y="154" font-weight="700" font-size="69" letter-spacing="-3" fill="#f6f8ff">Алексей Михнин</text>
-<text x="56" y="211" font-size="27" fill="#ccdbec">Корпоративный ИИ и машинное обучение</text>
-<text x="56" y="317" font-size="23" fill="#91aad2" font-weight="500">Python   ·   Flutter   ·   FastAPI   ·   SAP ERP</text>
+<path d="M50 41 H166" stroke="url(#spectrum)" stroke-width="5" stroke-linecap="round"/>
+<text x="47" y="119" font-weight="700" font-size="61" letter-spacing="-2.2" fill="#f6f8ff">Алексей Михнин</text>
+<text x="50" y="168" font-size="25" fill="#ccdbec">Прогнозирование и промышленный ИИ</text>
+<text x="50" y="232" font-weight="600" font-size="15" letter-spacing="1.4" fill="#6ae2ca">BASEMODEL   /   ЧОК   ·   СИНТЕТИЧЕСКИЕ ДАННЫЕ</text><polyline stroke="#7dbaff" points="50,316.6 98,297.1 146,298.2 194,290.7 242,267.4 290,293.6 338,285.8 386,272.1 434,299.8 482,319.1 530,308.6 578,317.2" stroke-width="3.4" stroke-linejoin="round" fill="none"/><circle fill="#7dbaff" cx="50" cy="316.6" r="3.3"/><circle fill="#7dbaff" cx="98" cy="297.1" r="3.3"/><circle fill="#7dbaff" cx="146" cy="298.2" r="3.3"/><circle fill="#7dbaff" cx="194" cy="290.7" r="3.3"/><circle fill="#7dbaff" cx="242" cy="267.4" r="3.3"/><circle fill="#7dbaff" cx="290" cy="293.6" r="3.3"/><circle fill="#7dbaff" cx="338" cy="285.8" r="3.3"/><circle fill="#7dbaff" cx="386" cy="272.1" r="3.3"/><circle fill="#7dbaff" cx="434" cy="299.8" r="3.3"/><circle fill="#7dbaff" cx="482" cy="319.1" r="3.3"/><circle fill="#7dbaff" cx="530" cy="308.6" r="3.3"/><circle fill="#7dbaff" cx="578" cy="317.2" r="3.3"/><polyline stroke="#63e1c6" points="50,325.4 98,302.6 146,303.0 194,279.3 242,287.5 290,279.6 338,250.3 386,292.6 434,285.5 482,308.3 530,326.7 578,295.6" stroke-width="3.4" stroke-linejoin="round" fill="none"/><circle fill="#63e1c6" cx="50" cy="325.4" r="3.3"/><circle fill="#63e1c6" cx="98" cy="302.6" r="3.3"/><circle fill="#63e1c6" cx="146" cy="303.0" r="3.3"/><circle fill="#63e1c6" cx="194" cy="279.3" r="3.3"/><circle fill="#63e1c6" cx="242" cy="287.5" r="3.3"/><circle fill="#63e1c6" cx="290" cy="279.6" r="3.3"/><circle fill="#63e1c6" cx="338" cy="250.3" r="3.3"/><circle fill="#63e1c6" cx="386" cy="292.6" r="3.3"/><circle fill="#63e1c6" cx="434" cy="285.5" r="3.3"/><circle fill="#63e1c6" cx="482" cy="308.3" r="3.3"/><circle fill="#63e1c6" cx="530" cy="326.7" r="3.3"/><circle fill="#63e1c6" cx="578" cy="295.6" r="3.3"/>
 <text text-anchor="middle" x="732" y="70" font-size="18" fill="#3ae3be" font-weight="600">PlateIQ</text>
 <g transform="translate(654 86) scale(.4)">
 <rect x="-9" y="-9" width="408" height="842" rx="49" stroke="#50617e" stroke-width="2.8" fill="#192336"/>
