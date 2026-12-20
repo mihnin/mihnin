@@ -1,8 +1,21 @@
 **English**　/　[Русский](https://github.com/mihnin/mihnin/blob/master/README.ru.md)　　　 [LinkedIn](https://www.linkedin.com/in/aleksei-mikhnin-49143825/)
 
-![Aleksei Mikhnin. Forecasting, industrial AI, BaseModel, PlateIQ, NODA and Stellara.](https://raw.githubusercontent.com/mihnin/mihnin/master/portfolio.svg)
+![Aleksei Mikhnin, AI Solutions Architect. Industrial AI, SAP, 1C, Excel and forecasting.](https://raw.githubusercontent.com/mihnin/mihnin/master/portfolio.svg?v=industrial-ai)
 
-I build forecasting tools and AI agents for industrial teams. My background in SAP ERP, finance and operations helps me trace a figure on a dashboard back to the decision it affects. I also teach Python, big data analytics and machine learning at MISIS University.
+I’m an **AI Solutions Architect** working with industrial companies. I build forecasting tools and AI agents for production and finance teams. My work includes an on-premises platform that connects SAP, 1C and Excel. I also teach Python, big data analytics and machine learning at MISIS University.
+
+## How I decide where to use agents
+
+**If one fact changes, which decisions do we have to revisit?** Consider this illustrative example. A camera records a delivery at 23:55 on 31 December. A clerk enters the receipt in SAP at 00:07 on 1 January.
+
+- **At the dock**, agents can check the gate, unloading and pallet labels independently. An orchestrator matches event IDs and timestamps to the delivery and flags missing pallets for the shift supervisor.
+- **At year-end**, one reporting agent can check the contract, acceptance documents and SAP posting against the same version of the records. Code runs the reconciliations. An accountant reviews the evidence and approves any correction.
+
+<p align="center">
+  <a href="https://github.com/mihnin/mihnin/blob/master/assets/agents-en.png"><img src="https://raw.githubusercontent.com/mihnin/mihnin/master/assets/agents-en.png" alt="One shipment arrives at 23:55 on 31 December and is entered in SAP at 00:07 on 1 January. On the factory floor, three camera agents send gate, unloading and label events to an orchestrator. For the annual report, a single finance agent checks the contract, acceptance documents and SAP entries to investigate the reporting period." width="420"></a>
+</p>
+
+[**Read the full example on LinkedIn**](https://www.linkedin.com/feed/update/urn:li:activity:7540469645993132032/)
 
 ## [BaseModel](https://github.com/mihnin/BaseModel)　·　Finance and operations
 
@@ -30,7 +43,6 @@ PlateIQ includes the Flutter and FastAPI source, PostgreSQL schema and instructi
 
 I also build bots, agent systems and digital avatars. For on-premises deployments, I run open-weight models and keep calculations and access checks in dedicated tools. Many projects are covered by confidentiality agreements. I’ll publish selected examples here and on LinkedIn as I obtain permission.
 
-[**Talk to me on LinkedIn**](https://www.linkedin.com/in/aleksei-mikhnin-49143825/) about the decision, the forecast horizon and the cost of a miss. No company data is needed to start.
+[**Talk to me on LinkedIn**](https://www.linkedin.com/in/aleksei-mikhnin-49143825/) about the decision you want to automate, the systems it depends on and how you verify the result. No company data is needed to start.
 
 [Books in Russian](https://www.litres.ru/author/aleksey-mihnin/)　·　[AI in use on Telegram](https://t.me/ai_inuse)
-
